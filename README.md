@@ -7,7 +7,7 @@ index.html            all page content (one page, anchored sections)
 assets/css/style.css  styles; light/dark themes are tokens at the top
 assets/js/main.js     mobile menu + active-section highlight in the nav
 assets/img/           favicon.svg, og.png (social share card), people/ (headshots)
-deploy.sh             publishes the site to Cloudflare Pages
+deploy.sh             publishes the site to Vercel (paracl.org)
 ```
 
 ## Hero graphic
@@ -23,17 +23,19 @@ python3 -m http.server 8000
 
 ## Deploy
 
-The site is hosted on Cloudflare Pages (project `paracl`) at **https://paracl.pages.dev/**. The source lives in [DavidMChan/paracl](https://github.com/DavidMChan/paracl).
+The site is hosted on Vercel (team `veridian-8482a4f5`, project `paracl`) at **https://paracl.org/**, with `www.paracl.org` attached to the same project. The domain is registered through Vercel in the same team and auto-renews each December. The source lives in [DavidMChan/paracl](https://github.com/DavidMChan/paracl), which is connected to the Vercel project, so pushing to `main` deploys automatically.
 
-To publish changes, commit them and run:
+To deploy the working tree by hand, run:
 
 ```sh
 ./deploy.sh
 ```
 
-It uploads only `index.html` and `assets/`. You need to be logged in with `wrangler login` to the Cloudflare account that owns the project.
+`.vercelignore` keeps everything except `index.html` and `assets/` off the site. You need `vercel login` with access to the Veridian team.
 
-If the URL ever changes (for example a custom domain), update `canonical`, `og:url` and `og:image` at the top of `index.html`.
+The older Cloudflare Pages copy at https://paracl.pages.dev/ is no longer updated.
+
+If the URL ever changes, update `canonical`, `og:url` and `og:image` at the top of `index.html`.
 
 ## Common updates
 

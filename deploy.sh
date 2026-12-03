@@ -1,10 +1,6 @@
 #!/usr/bin/env sh
-# Deploy the site to Cloudflare Pages (https://paracl.pages.dev).
-# Needs `wrangler login` with access to the Cloudflare account that owns the "paracl" project.
+# Deploy the site to Vercel production (https://paracl.org).
+# Needs `vercel login` with access to the Veridian team. .vercelignore limits the upload to index.html and assets/.
 set -eu
 cd "$(dirname "$0")"
-out=$(mktemp -d)
-trap 'rm -rf "$out"' EXIT
-cp index.html "$out/"
-cp -R assets "$out/"
-wrangler pages deploy "$out" --project-name paracl --branch main --commit-dirty=true
+vercel deploy --prod --yes --scope veridian-8482a4f5
