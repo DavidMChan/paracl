@@ -41,7 +41,7 @@ If the URL ever changes, update `canonical`, `og:url` and `og:image` at the top 
 
 All of these are in `index.html`:
 
-- **Dates.** The Important Dates timeline mirrors the dates on the two OpenReview venues ([direct](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/ParaCL), [ARR commitment](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/ParaCL_ARR_Commitment)), all AoE. Camera-ready and pre-recorded videos are due two weeks before ACL's July 3 proceedings deadline. Update both places together. The exact workshop day (August 18 or 19) still needs filling in, in the hero and the timeline.
+- **Dates.** The Important Dates timeline mirrors the dates on the two OpenReview venues ([direct](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/ParaCL), [ARR commitment](https://openreview.net/group?id=aclweb.org/ACL/2027/Workshop/ParaCL_ARR_Commitment)), all AoE. Camera-ready papers are due two weeks before ACL's July 3 proceedings deadline, and pre-recorded videos are due July 3. There is no rebuttal period. Update both places together. The exact workshop day (August 18 or 19) still needs filling in, in the hero and the timeline.
 - **Submission links.** The two OpenReview buttons are in the `.submit` block at the end of the CFP section.
 - **Photos and links.** Each card has a 320×320 headshot in `assets/img/people/<name>.jpg`, and the name links to that person's homepage. To change a photo, replace the file with a square crop.
 - **Tentative speaker.** Taehong Cho (listed as tentative in the proposal) is in a commented-out block in the Speakers section. Uncomment it once he is confirmed.
